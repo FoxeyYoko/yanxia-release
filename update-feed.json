@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "publishedAt": "2026-12-21",
-  "downloadUrl": "https://github.com/FoxeyYoko/yanxia-release/releases/download/v0.9.0/yanxia-0.9.0-update.zip",
-  "sha256": "50e91fea17dbe82c399481309e1a4f20fde47fd90a468c144f17cb5fd568b86b",
+  "downloadUrl": "https://github.com/FoxeyYoko/yanxia-release/releases/download/v0.9.1/yanxia-0.9.1-update.zip",
+  "sha256": "bcd19eb3c6df720c34d6b1c5f0367075fbeb64a938c1210ce86de87058927a4a",
   "migration": "manual",
-  "notes": "这次多了什么：总控新增更新中心，能看 SurfCore 和已装 DSH 插件有没有新版，也能看官方更新公告。修了什么：B 站扩展窗口的空引用报错已修。你要做什么：总控会自动检查并提示；确认后才会下载、备份和替换代码，不会碰人格、记忆、账号配置。"
+  "notes": "这次多了什么：新装的檐下默认自带 GitHub 更新源，不用再手填。修了什么：修复 0.9.0 新装默认不带更新源的问题。你要做什么：正常安装；以后有新版本，控制台会检查并提示，确认后才会下载、备份、替换。"
 }
